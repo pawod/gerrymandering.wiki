@@ -8,18 +8,19 @@ To display the LaTEX formulas contained in this wiki, you may use [this chrome e
 
 **1. Calculation of a *gerry-score* using various metrics for [compactness](https://github.com/pawod/gerrymandering/wiki/Gerrymandering-Indicators)**
 
-- visualization of election results
-- visualization of gerry-score by district
-- visualization of total gerry-score (all districts)
-- color districts on map by gerry-score (green to red & blue to yellow for color blind users)
+- Calculation of gerry-score by district (Wahlkreis)
+- Coloring districts on map by gerry-score
 
-**2. Redistriction (TODO)**
+**2. Simple Analysis of Election Results**
+- Visualization of overall election results per party
+- Visualization of election results for each party per district on map
 
-- reshape districts such that gerry-score is reduced
-- reshape districts such that a selected party wins or gets more influence
-
-
-# TODOs
+# Open Tasks
+- Election Analysis
+  - Comparison of district shapes in different elections and analysis of their influence on results
+- Redistriction
+  - Prevention of Gerrymandering: Reshaping districts such that gerry-score is reduced
+  - Active Gerrymandering: Reshaping districts such that a selected party wins or gains more influence
 
 - are there any [specifics of german election law](https://github.com/pawod/gerrymandering/wiki/German-Election-Law) to be considered for the analysis?
 

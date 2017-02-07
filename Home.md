@@ -22,7 +22,9 @@ To display the LaTEX formulas contained in this wiki, you may use [this chrome e
   - Prevention of Gerrymandering: Reshaping districts such that gerry-score is reduced
   - Active Gerrymandering: Reshaping districts such that a selected party wins or gains more influence
 
-- are there any [specifics of german election law](https://github.com/pawod/gerrymandering/wiki/German-Election-Law) to be considered for the analysis?
+- [German election law](https://github.com/pawod/gerrymandering/wiki/German-Election-Law)
+  - What specifics have to be considered for the analysis of berlin state elections in terms of Gerrymandering?
+  - Is Gerrymandering possible at all or are the effects of redistricting mitigated by German election law?
 
 # Technical Details
 

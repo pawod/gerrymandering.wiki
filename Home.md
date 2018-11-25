@@ -1,3 +1,5 @@
+# About
+
 This project was part of the course "Geospatial Databases" in the winter term of 2016/2017 at the Free University of Berlin. It aims to inspect the [18th Berlin state election](https://en.wikipedia.org/wiki/Berlin_state_election,_2016) in terms of Gerrymandering.
 
 [[https://github.com/pawod/gerrymandering/blob/master/screenshot.png|alt=octocat]]
